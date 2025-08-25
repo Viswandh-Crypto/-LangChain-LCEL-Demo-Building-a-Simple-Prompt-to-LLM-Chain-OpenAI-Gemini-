@@ -1,10 +1,6 @@
 # -LangChain-LCEL-Demo-Building-a-Simple-Prompt-to-LLM-Chain-OpenAI-Gemini-
-Perfect timing ⚡—a solid **README** will make your repo look professional and easy to follow. Here’s a clean, structured draft tailored for this first project:
 
 ---
-
-# LangChain Project : Simple Prompt-to-LLM Chain with LCEL
-
 This project demonstrates how to build a **simple custom chain** using **LangChain Expression Language (LCEL)**.
 It shows how to define a prompt, connect it to a Large Language Model (LLM), and invoke it to get responses.
 
